@@ -1,0 +1,19 @@
+name: MawiMinigames
+version: '${version}'
+main: com.mawi.minigames.MawiMinigames
+api-version: '26.2'
+author: MawiTeam
+description: Modular multi-arena minigames plugin for Paper.
+commands:
+  event:
+    description: Player event commands
+    usage: /event <join|leave|list|info>
+  mmadmin:
+    description: MawiMinigames administration
+    usage: /mmadmin <arena|wand|region|spawn|start|stop|reload>
+    permission: mawiminigames.admin
+permissions:
+  mawiminigames.admin:
+    default: op
+  mawiminigames.bypass:
+    default: op
