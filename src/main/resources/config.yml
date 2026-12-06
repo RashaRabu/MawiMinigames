@@ -1,0 +1,12 @@
+settings:
+  selection-tool: WOODEN_AXE
+  autosave-interval-seconds: 60
+  command-restrictions:
+    enabled: true
+    bypass-permission: mawiminigames.bypass
+    allowed:
+      - event
+      - event leave
+announcements:
+  prefix: '&8[&#A7C957MawiMinigames&8] '
+  countdown-seconds: [30, 15, 10, 5, 4, 3, 2, 1]
